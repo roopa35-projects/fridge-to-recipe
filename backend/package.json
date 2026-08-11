@@ -1,0 +1,13 @@
+{
+  "name": "veggie-recipes-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Recipe generator with a swappable mock/live AI layer.",
+  "main": "server.js",
+  "scripts": { "dev": "node server.js" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
